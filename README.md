@@ -36,7 +36,7 @@ https://geekyair-task.vercel.app/
 
 ## 📁 Folder Structure
 
-postpilot-landing/
+geekyair_task/
 │
 ├── public/
 │ ├── logo.svg

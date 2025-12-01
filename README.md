@@ -7,7 +7,7 @@ Built with **React**, **TypeScript**, and **TailwindCSS**, focusing on clean UI,
 
 ## 🚀 Live Demo
 
-(Insert your deployed link here)
+https://geekyair-task.vercel.app/
 
 ---
 
@@ -118,8 +118,8 @@ hooks/useCountUp → Custom hook to animate numbers when visible
 Clone the repo:
 
 ```bash
-git clone https://github.com/your-username/postpilot-landing.git
-cd postpilot-landing
+git clone https://github.com/RahmaElbially/geekyair_task
+cd geekyair_task
 ```
 
 Install dependencies:

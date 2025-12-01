@@ -1,0 +1,69 @@
+@import "tailwindcss/theme";
+@import "tailwindcss";
+@import "tailwindcss/utilities";
+
+@theme {
+  --color-lightBlack: #2e2f35;
+  --color-orangeColor: #ff6d2c;
+  --color-titleColor: #009387;
+  --color-darkGray: #58595d;
+}
+
+@theme {
+  --font-covered: "Covered By Your Grace", "cursive";
+}
+
+body {
+  color: var(--color-lightBlack);
+}
+
+.colored-word {
+  @apply text-titleColor font-medium font-covered;
+}
+
+.section-title {
+  @apply font-bold xl:text-6xl lg:text-5xl text-4xl text-center mx-auto;
+}
+
+.btn-shadow {
+  box-shadow: 3px 4px 0px 0px var(--color-lightBlack);
+}
+
+@keyframes scroll-up {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes scroll-down {
+  0% {
+    transform: translateY(-50%);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.animate-scroll-up {
+  animation: scroll-up 10s linear infinite;
+}
+
+.animate-scroll-down {
+  animation: scroll-down 10s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 20s linear infinite;
+}
